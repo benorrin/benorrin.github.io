@@ -24,6 +24,7 @@ layout: default
             <footer class="detail-footer">
                 <a href="/projects/" class="btn btn-outline">← All projects</a>
                 {% if page.play %}<a href="{{ page.play }}" class="btn">Play in your browser →</a>
+                {% elsif page.live %}<a href="{{ page.live }}" class="btn">View the live site →</a>
                 {% elsif page.source %}<a href="{{ page.source }}" target="_blank" rel="noopener noreferrer" class="btn">Source code →</a>{% endif %}
             </footer>
         </div>
@@ -37,9 +38,11 @@ layout: default
                 </dl>
                 {% if page.play %}
                 <a href="{{ page.play }}" class="btn btn-sm detail-cta">Play in your browser →</a>
+                {% elsif page.live %}
+                <a href="{{ page.live }}" class="btn btn-sm detail-cta">View the live site →</a>
                 {% endif %}
                 {% if page.source %}
-                <a href="{{ page.source }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm detail-cta{% if page.play %} btn-outline{% endif %}">
+                <a href="{{ page.source }}" target="_blank" rel="noopener noreferrer" class="btn btn-sm detail-cta{% if page.play or page.live %} btn-outline{% endif %}">
                     {% include icon-github.html %}
                     View on GitHub
                 </a>

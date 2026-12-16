@@ -1,3 +1,6 @@
+- date: 2026-12-16
+  changes:
+    - New project, [UK history timeline](/projects/uk-history), every monarch of England and the UK since Alfred the Great, with the major events around them
 - date: 2026-11-05
   changes:
     - Updated the [uses](/uses/) page with the current homelab, which has outgrown the one Raspberry Pi
